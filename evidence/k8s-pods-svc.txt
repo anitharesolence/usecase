@@ -1,0 +1,10 @@
+NAME                       READY   STATUS    RESTARTS   AGE
+pod/api-86cf5cc8fc-67kkr   1/1     Running   0          20s
+pod/api-86cf5cc8fc-qs72r   1/1     Running   0          20s
+pod/web-6b4bc59b58-nddb4   1/1     Running   0          20s
+pod/web-6b4bc59b58-z99sq   1/1     Running   0          20s
+
+NAME                 TYPE           CLUSTER-IP      EXTERNAL-IP   PORT(S)          AGE
+service/api          ClusterIP      10.98.98.85     <none>        5000/TCP         20s
+service/kubernetes   ClusterIP      10.96.0.1       <none>        443/TCP          46m
+service/web          LoadBalancer   10.111.85.160   localhost     8080:31227/TCP   20s

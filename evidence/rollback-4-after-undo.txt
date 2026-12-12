@@ -1,0 +1,4 @@
+NAME                   READY   STATUS        RESTARTS       AGE
+api-6998c874ff-bjnk9   0/1     Terminating   6 (102s ago)   7m13s
+api-86cf5cc8fc-kjqzc   1/1     Running       0              8m8s
+api-86cf5cc8fc-x6sxm   1/1     Running       0              8m8s
